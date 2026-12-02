@@ -39,11 +39,11 @@ S.setDataStyle(p, { layer: dl.id, by: 'field:grown_t', method: 'manual', breaks:
 dl.style.title = `Colour: cocoa the country grew in ${Y} (tonnes)`;
 S.setColumnLabels(p, { layer: dl.id, labels: [{ column: 'to_australia_t', label: `Tonnes to Australia, ${Y}` }, { column: 'chocolate_t', label: 'Chocolate (t)' }, { column: 'cocoa_t', label: 'Cocoa beans, paste, butter and powder (t)' }, { column: 'grown_t', label: `Cocoa grown, ${Y} (t)` }, { column: 'share_pct', label: 'Share of Australia’s imports (%)' }, { column: 'grown_state', label: 'Grows cocoa' }, { column: 'to_australia_t', dataset: ly.dataset.id, label: 'Tonnes shipped to Australia' }] });
 const CALLOUTS = [
-    { key: 'CIV', text: `Côte d’Ivoire grows ${Math.round(N.civ.world_share_pct)}%\nof the world’s cocoa.\nAustralia took ${fmt(N.civ.to_australia_t)} t`, dx: -40, dy: 120 },
-    { key: 'MYS', text: `Malaysia grows almost none\nbut grinds it: ${fmt(rows.find((r) => r.key === 'MYS').to_australia_t)} t`, dx: -60, dy: 150 },
-    { key: 'DEU', text: `Germany: ${fmt(rows.find((r) => r.key === 'DEU').to_australia_t)} t,\nnearly all chocolate`, dx: 160, dy: -60 },
+    { key: 'CIV', text: `Côte d’Ivoire grows ${Math.round(N.civ.world_share_pct)}%\nof the world’s cocoa.\nAustralia took ${fmt(N.civ.to_australia_t)} t` },
+    { key: 'MYS', text: `Malaysia grows almost none\nbut grinds it: ${fmt(rows.find((r) => r.key === 'MYS').to_australia_t)} t` },
+    { key: 'DEU', text: `Germany: ${fmt(rows.find((r) => r.key === 'DEU').to_australia_t)} t,\nnearly all chocolate` },
 ];
-const MAP = { symbols: { column: 'field:to_australia_t', spread: true, max: 34 }, projection: { kind: 'equal-earth', lon: 20, lat: 12, zoom: 1.3 }, graticule: 20, legendLook: 'column', labels: true, names: 14, sizeTitle: `Size: tonnes to Australia, ${Y}`, callouts: CALLOUTS };
+const MAP = { symbols: { column: 'field:to_australia_t', spread: true, max: 34 }, projection: { kind: 'equal-earth', lon: 20 }, graticule: 20, legendLook: 'column', labels: true, names: 14, sizeTitle: `Size: tonnes to Australia, ${Y}`, callouts: CALLOUTS };
 const title = `Australia’s chocolate comes from countries that grow no cocoa`;
 const sub = `${fmt(N.total_t)} tonnes of cocoa and chocolate shipped to Australia in ${Y}, a circle for each of ${N.countries} countries. ${Math.round(N.chocolate_from_non_growers_pct)}% of the chocolate came from countries with no cocoa crop.`;
 CS.addChart(p, { type: 'map', source: `layer:${dl.id}`, title, subtitle: sub, credit: SOURCE, legendTitle: `Colour: cocoa grown at home, ${Y} (t)`, size: '16:9', theme: 'film', map: MAP });
