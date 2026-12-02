@@ -1,0 +1,265 @@
+{
+ "year": "2024",
+ "countries": 77,
+ "total_t": 136812,
+ "chocolate_t": 68983,
+ "cocoa_t": 67828,
+ "chocolate_from_non_growers_pct": 95.3,
+ "all_from_non_growers_pct": 63.8,
+ "world_crop_t": 5233245,
+ "civ": {
+  "grown_t": 1890442,
+  "world_share_pct": 36.1,
+  "to_australia_t": 4214.3,
+  "share_pct": 3.08
+ },
+ "gha": {
+  "grown_t": 530000,
+  "world_share_pct": 10.1,
+  "to_australia_t": 1686.7,
+  "share_pct": 1.23
+ },
+ "top_growers_sending": [
+  {
+   "name": "C\u00f4te d'Ivoire",
+   "grown_t": 1890442,
+   "to_australia_t": 4214.3,
+   "share_pct": 3.08
+  },
+  {
+   "name": "Indonesia",
+   "grown_t": 632702,
+   "to_australia_t": 15006.4,
+   "share_pct": 10.97
+  },
+  {
+   "name": "Ghana",
+   "grown_t": 530000,
+   "to_australia_t": 1686.7,
+   "share_pct": 1.23
+  },
+  {
+   "name": "Ecuador",
+   "grown_t": 403699,
+   "to_australia_t": 936.8,
+   "share_pct": 0.68
+  },
+  {
+   "name": "Brazil",
+   "grown_t": 297509,
+   "to_australia_t": 44.5,
+   "share_pct": 0.03
+  },
+  {
+   "name": "Peru",
+   "grown_t": 157252,
+   "to_australia_t": 1270.2,
+   "share_pct": 0.93
+  },
+  {
+   "name": "Colombia",
+   "grown_t": 67678,
+   "to_australia_t": 31.5,
+   "share_pct": 0.02
+  },
+  {
+   "name": "Dominican Republic",
+   "grown_t": 57461,
+   "to_australia_t": 133.0,
+   "share_pct": 0.1
+  }
+ ],
+ "top": [
+  {
+   "name": "Malaysia",
+   "to_australia_t": 25316.3,
+   "chocolate_t": 1918.0,
+   "cocoa_t": 23398.3,
+   "share_pct": 18.5,
+   "grown_t": 445,
+   "grown_state": "grows"
+  },
+  {
+   "name": "Singapore",
+   "to_australia_t": 21052.6,
+   "chocolate_t": 3608.6,
+   "cocoa_t": 17444.0,
+   "share_pct": 15.39,
+   "grown_t": "",
+   "grown_state": "none"
+  },
+  {
+   "name": "Indonesia",
+   "to_australia_t": 15006.4,
+   "chocolate_t": 13.9,
+   "cocoa_t": 14992.5,
+   "share_pct": 10.97,
+   "grown_t": 632702,
+   "grown_state": "grows"
+  },
+  {
+   "name": "Germany",
+   "to_australia_t": 11385.6,
+   "chocolate_t": 11235.6,
+   "cocoa_t": 150.0,
+   "share_pct": 8.32,
+   "grown_t": "",
+   "grown_state": "none"
+  },
+  {
+   "name": "New Zealand",
+   "to_australia_t": 11326.6,
+   "chocolate_t": 11324.0,
+   "cocoa_t": 2.6,
+   "share_pct": 8.28,
+   "grown_t": "",
+   "grown_state": "none"
+  },
+  {
+   "name": "Italy",
+   "to_australia_t": 9251.2,
+   "chocolate_t": 9129.5,
+   "cocoa_t": 121.7,
+   "share_pct": 6.76,
+   "grown_t": "",
+   "grown_state": "none"
+  },
+  {
+   "name": "United States",
+   "to_australia_t": 4816.5,
+   "chocolate_t": 4797.9,
+   "cocoa_t": 18.5,
+   "share_pct": 3.52,
+   "grown_t": "",
+   "grown_state": "none"
+  },
+  {
+   "name": "Belgium",
+   "to_australia_t": 4586.1,
+   "chocolate_t": 4471.8,
+   "cocoa_t": 114.3,
+   "share_pct": 3.35,
+   "grown_t": "",
+   "grown_state": "none"
+  },
+  {
+   "name": "C\u00f4te d'Ivoire",
+   "to_australia_t": 4214.3,
+   "chocolate_t": 0.0,
+   "cocoa_t": 4214.3,
+   "share_pct": 3.08,
+   "grown_t": 1890442,
+   "grown_state": "grows"
+  },
+  {
+   "name": "Netherlands",
+   "to_australia_t": 4118.7,
+   "chocolate_t": 2063.4,
+   "cocoa_t": 2055.3,
+   "share_pct": 3.01,
+   "grown_t": "",
+   "grown_state": "none"
+  },
+  {
+   "name": "Switzerland",
+   "to_australia_t": 3821.1,
+   "chocolate_t": 3676.6,
+   "cocoa_t": 144.5,
+   "share_pct": 2.79,
+   "grown_t": "",
+   "grown_state": "none"
+  },
+  {
+   "name": "Poland",
+   "to_australia_t": 3169.0,
+   "chocolate_t": 3169.0,
+   "cocoa_t": 0.0,
+   "share_pct": 2.32,
+   "grown_t": "",
+   "grown_state": "none"
+  }
+ ],
+ "none": [
+  "Singapore",
+  "Germany",
+  "New Zealand",
+  "Italy",
+  "United States",
+  "Belgium",
+  "Netherlands",
+  "Switzerland",
+  "Poland",
+  "Canada",
+  "China",
+  "France",
+  "United Kingdom",
+  "Egypt",
+  "Spain",
+  "Slovakia",
+  "Greece",
+  "Croatia",
+  "Bangladesh",
+  "Turkey",
+  "Hungary",
+  "Taiwan",
+  "South Korea",
+  "Ireland",
+  "Sweden",
+  "Serbia",
+  "Denmark",
+  "Lithuania",
+  "United Arab Emirates",
+  "South Africa",
+  "Austria",
+  "Japan",
+  "Bulgaria",
+  "Hong Kong",
+  "Lebanon",
+  "Israel",
+  "Czech Republic",
+  "Luxembourg",
+  "Iran",
+  "Portugal",
+  "Bosnia and Herzegovina",
+  "Pakistan",
+  "Syrian Arab Republic",
+  "Russia",
+  "Saudi Arabia",
+  "Ukraine",
+  "Finland",
+  "Iraq",
+  "Morocco",
+  "Jordan",
+  "Nepal",
+  "Chile",
+  "Georgia",
+  "Romania"
+ ],
+ "no_figure": [],
+ "total_by_year": {
+  "2014": 125881,
+  "2015": 151920,
+  "2016": 143118,
+  "2017": 134311,
+  "2018": 132476,
+  "2019": 136315,
+  "2020": 131654,
+  "2021": 135901,
+  "2022": 136473,
+  "2023": 128803,
+  "2024": 136812
+ },
+ "chocolate_by_year": {
+  "2014": 77628,
+  "2015": 95905,
+  "2016": 92601,
+  "2017": 82153,
+  "2018": 78465,
+  "2019": 84592,
+  "2020": 77563,
+  "2021": 78994,
+  "2022": 72698,
+  "2023": 70983,
+  "2024": 68983
+ }
+}

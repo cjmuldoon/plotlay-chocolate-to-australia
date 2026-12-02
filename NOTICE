@@ -1,0 +1,16 @@
+Australia's chocolate comes from countries that grow no cocoa. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  Derived from FAOSTAT, Food and Agriculture Organization of the United Nations: Detailed trade matrix and Crops and
+  livestock products (2025), Creative Commons Attribution 4.0 International. The derived tables are shared under the
+  same licence (LICENSE-DATA). Please credit: "FAO, FAOSTAT (CC BY 4.0); tables by Plotlay (getplotlay.com)".
+  Downloaded 2 December 2026. Country points and land: Natural Earth, public domain.
+
+VISUALS (visuals/)
+  Creative Commons Attribution 4.0 International. Keep this credit with them: "Plotlay (getplotlay.com). Cocoa: FAO,
+  FAOSTAT, CC BY 4.0. Places and land: Natural Earth."
+
+CODE (scripts/)
+  MIT licence (LICENSE).
+
+This is independent work using open data, not endorsed by FAO.
